@@ -5,7 +5,7 @@ description: 走路有不同的樣態，展現人本的叛逆、猶豫、目的�
 location: 史瓦帝尼
 image: image/關於走15.webp
 featured: false
-draft: true
+draft: false
 gallery_category:
   - 街拍
 ---
